@@ -16,7 +16,7 @@ A responsive travel website concept built with HTML and CSS, with a small JavaSc
 Open `index.html` in a browser. No build tools or dependencies are required.
 
 ## Note
-The trip planner is a demonstration only. It does not submit, store, or process bookings.
+The trip planner is a demonstration only. It does not submit, store, or process bookings. Ensure to open "index.html" in a broswer of your choosing, do not just open the notepad file.
 
 ## Author
 Created as a personal web development project.
